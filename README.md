@@ -11,7 +11,7 @@ production services, internal tooling, observability, networking and the occasio
 
 ### lab
 
-**ccn.rest**
+**cerebrex.net**
 HomeDataCenter / self-hosting / networking / infrastructure experiments
 
-[enter →](https://ccn.rest)
+[enter →](https://cerebrex.net)
